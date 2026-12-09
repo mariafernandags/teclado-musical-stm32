@@ -1,0 +1,23 @@
+# Build
+Objects/
+Listings/
+DebugConfig/
+RTE/_*/
+
+# Arquivos gerados
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lst
+*.map
+*.build_log.htm
+*.dep
+*.iex
+*.lnp
+*.sct.bak
+
+# Config local do usuário/IDE
+*.uvguix.*
+*.bak
